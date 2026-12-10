@@ -24,7 +24,7 @@ function Sidebar({ isCollapsed }: SidebarProps) {
 
   return (
     <aside
-      className={`flex h-screen flex-col border-r border-slate-200 bg-white transition-all duration-300 ${
+      className={`sticky top-0 flex h-screen shrink-0 flex-col border-r border-slate-200 bg-white transition-all duration-300 ${
         isCollapsed ? 'w-20' : 'w-64'
       }`}
     >

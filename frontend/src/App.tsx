@@ -3,16 +3,14 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Sidebar from './components/layout/Sidebar'
 import Header from './components/layout/Header'
 import Overview from './pages/Overview'
-
+import Telemetry from './pages/Telemetry'
 
 
 function RobotStatus() {
   return <h1 className="text-2xl font-bold">Robot Status</h1>
 }
 
-function Telemetry() {
-  return <h1 className="text-2xl font-bold">Telemetry</h1>
-}
+
 
 function ActivityLogs() {
   return <h1 className="text-2xl font-bold">Activity</h1>
